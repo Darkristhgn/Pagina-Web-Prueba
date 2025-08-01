@@ -1,0 +1,19 @@
+body
+{
+    background-color: rgb(230, 246, 206);
+}
+th
+{
+  background-color: aquamarine;
+  text-align: center;
+    
+}
+h1
+{
+    text-align: center;
+    background-color: azure;  
+}
+table
+{
+    border:2px,solid,black ;
+}
